@@ -1,0 +1,6 @@
+fastapi>=0.115,<1
+uvicorn>=0.30,<1
+pandas>=2.2,<3
+joblib>=1.4,<2
+gspread>=6.1,<7
+oauth2client>=4.1,<5
